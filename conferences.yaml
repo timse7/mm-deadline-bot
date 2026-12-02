@@ -584,3 +584,25 @@ conferences:
       - type: conference
         label: Conference Starts
         date: "2027-03-30"
+
+  # Third edition, held with MMSys 2027 in Ghent. The site doesn't say "ACM
+  # GMSys" in its short name yet; the organisers will update it.
+  - name: ACM GMSys 2027
+    short: GMSys 2027
+    full_name: ACM Green Multimedia Systems Workshop
+    url: https://cim-lab.vercel.app/gmsys-2027
+    tags: ["#GMSys2027", "#GreenMultimedia"]
+    verified: "2026-12-02"
+    deadlines:
+      - type: submission
+        label: Workshop Paper Submission
+        date: "2027-01-11"
+      - type: notification
+        label: Acceptance Notification
+        date: "2027-02-01"
+      - type: camera_ready
+        label: Camera-Ready Deadline
+        date: "2027-02-19"
+      - type: conference
+        label: Workshop Day
+        date: "2027-04-02"

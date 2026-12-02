@@ -19,6 +19,7 @@ Live at **[@mmcountdown.eurosky.social](https://bsky.app/profile/mmcountdown.eur
 | EUSIPCO | European Signal Processing Conference |
 | EUVIP | European Conference on Visual Information Processing |
 | GLOBECOM CSM | IEEE Global Communications Conference — Communication Software and Multimedia Symposium |
+| GMSys | ACM Green Multimedia Systems Workshop |
 | IBC | International Broadcasting Convention |
 | ICASSP | IEEE International Conference on Acoustics, Speech and Signal Processing |
 | ICC CSM | IEEE International Conference on Communications — Communication Software and Multimedia Symposium |

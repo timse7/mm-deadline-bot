@@ -25,7 +25,7 @@ conferences:
     full_name: ACM Mile-High Video
     url: https://www.mile-high.video/
     tags: ["#MHV2027", "#VideoTechnology"]
-    verified: "2026-11-24"
+    verified: "2026-12-08"
     deadlines:
       - type: submission
         label: Abstract Submission
@@ -38,7 +38,7 @@ conferences:
       - type: submission
         label: Full Paper Submission
         stage: Paper
-        date: "2026-12-11"
+        date: "2026-12-18"   # extended from 2026-12-11, firm
       - type: notification
         label: Acceptance Notification
         stage: Paper

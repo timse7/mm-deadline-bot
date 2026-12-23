@@ -301,17 +301,20 @@ conferences:
     full_name: IEEE International Conference on Multimedia & Expo
     url: https://2027.ieeeicme.org
     tags: ["#ICME2027", "#MultimediaExpo"]
-    verified: "2026-11-24"
+    verified: "2026-12-23"
     deadlines:
       - type: submission
         label: Full Paper Submission
-        date: "2026-12-30"
+        date: "2027-01-10"   # extended from 2026-12-30
       - type: rebuttal
         label: Author Rebuttal Ends
         date: "2027-03-04"
       - type: notification
         label: Acceptance Notification
         date: "2027-03-24"
+      - type: camera_ready
+        label: Camera-Ready & Author Registration
+        date: "2027-05-10"
       - type: conference
         label: Conference Starts
         date: "2027-07-13"
